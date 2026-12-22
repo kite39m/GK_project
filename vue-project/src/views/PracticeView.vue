@@ -8,7 +8,7 @@
           <div class="setup-header">
             <div class="brand">
               <span class="logo-dot"></span>
-              <span class="logo-text">SpeedCalc</span>
+              <span class="logo-text">速算</span>
             </div>
             <h1 class="setup-title">赵文阳的专属备考智库</h1>
             <p class="setup-subtitle">精准攻克行测速算</p>
@@ -53,7 +53,7 @@
           <div class="topbar-right">
             <div class="timer-chip">
               <span class="timer-label">本题</span>
-              <span class="timer-val">{{ currentQuestionTime }}s</span>
+              <span class="timer-val">{{ currentQuestionTime }}秒</span>
             </div>
             <div class="timer-chip timer-chip--dark">
               <span class="timer-label">总用时</span>
@@ -65,7 +65,7 @@
         <!-- 题目卡片 -->
         <Transition name="slide-fade" mode="out-in">
           <div :key="currentIndex" class="question-card">
-            <span class="q-badge">Q{{ currentIndex + 1 }}</span>
+            <span class="q-badge">第{{ currentIndex + 1 }}题</span>
             <p class="q-text">{{ currentQuestion.question }}</p>
 
             <div class="options">
@@ -112,7 +112,7 @@
             <div class="stat-label">总耗时</div>
           </div>
           <div class="stat-card">
-            <div class="stat-value stat-value--mono">{{ avgTimePerQuestion }}<span class="stat-unit">s</span></div>
+            <div class="stat-value stat-value--mono">{{ avgTimePerQuestion }}<span class="stat-unit">秒</span></div>
             <div class="stat-label">平均用时</div>
           </div>
         </div>
@@ -126,11 +126,11 @@
             :class="q.isCorrect ? 'review-card--ok' : 'review-card--fail'"
           >
             <div class="review-head">
-              <span class="review-idx">Q{{ idx + 1 }}</span>
+              <span class="review-idx">第{{ idx + 1 }}题</span>
               <span class="review-badge" :class="q.isCorrect ? 'badge-ok' : 'badge-fail'">
                 {{ q.isCorrect ? '正确' : '错误' }}
               </span>
-              <span class="review-time">{{ q.timeSpent }}s</span>
+              <span class="review-time">{{ q.timeSpent }}秒</span>
             </div>
 
             <p class="review-question">{{ q.question }}</p>

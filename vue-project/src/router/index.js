@@ -17,50 +17,62 @@ const router = createRouter({
       name: 'login',
       component: LoginView,
       // 🌟 新增：告诉系统，这个页面不需要显示导航栏
-      meta: { hideNav: true } 
+      meta: { hideNav: true, title: '登录' } 
     },
     {
       path: '/',
       name: 'home',
-      component: HomeView
+      component: HomeView,
+      meta: { title: '首页答疑' }
     },
     {
       path: '/bank',
       name: 'bank',
-      component: BankView
+      component: BankView,
+      meta: { title: '专项题库' }
     },
     {
       path: '/practice',
       name: 'practice',
-      component: PracticeView
+      component: PracticeView,
+      meta: { title: '速算练习' }
     },
     {
       path: '/xingce',
       name: 'xingce',
-      component: XingceView
+      component: XingceView,
+      meta: { title: '行测训练' }
     },
     {
       path: '/xingce/:module',
       name: 'xingce-module',
-      component: XingceModuleView
+      component: XingceModuleView,
+      meta: { title: '行测答题' }
     },
     {
       path: '/shenlun',
       name: 'shenlun',
-      component: ShenlunView
+      component: ShenlunView,
+      meta: { title: '申论训练' }
     },
     {
       path: '/shenlun/write',
       name: 'shenlun-write',
-      component: ShenlunWriteView
+      component: ShenlunWriteView,
+      meta: { title: '申论写作' }
     },
     {
       path: '/panduan',
       name: 'Panduan',
       component: PanduanView,
-      meta: { requiresAuth: true }
+      meta: { requiresAuth: true, title: '判断推理辅导' }
     }
   ]
+})
+
+const APP_TITLE = '国考智能备考'
+router.afterEach((to) => {
+  document.title = to.meta.title ? `${to.meta.title} · ${APP_TITLE}` : APP_TITLE
 })
 
 // 路由守卫：登录拦截

@@ -6,7 +6,7 @@
       <div class="login-header">
         <div class="brand">
           <span class="logo-dot"></span>
-          <span class="logo-text">Gemini</span>
+          <span class="logo-text">国考</span>
         </div>
         <h1 class="login-title">登录</h1>
         <p class="login-subtitle"></p>
