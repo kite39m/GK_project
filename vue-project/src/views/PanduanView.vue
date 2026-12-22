@@ -1,7 +1,7 @@
 <template>
   <div class="panduan-view">
     <div class="header">
-      <el-page-header @back="goBack">
+      <el-page-header title="返回" @back="goBack">
         <template #content>
           <span class="title">判断推理辅导</span>
         </template>

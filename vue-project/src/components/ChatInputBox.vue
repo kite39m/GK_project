@@ -81,7 +81,7 @@ import { ref, computed, nextTick } from 'vue'
 
 const props = defineProps({
   placeholder: { type: String, default: '输入你的备考问题...' },
-  model: { type: String, default: 'Pro' },
+  model: { type: String, default: '专业版' },
   disabled: { type: Boolean, default: false },
 })
 

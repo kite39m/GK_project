@@ -34,7 +34,7 @@
       <!-- Question card -->
       <div class="question-card">
         <div class="question-head">
-          <span class="q-badge">Q{{ currentIndex + 1 }}</span>
+          <span class="q-badge">第{{ currentIndex + 1 }}题</span>
           <span v-if="currentQuestion.difficulty" class="difficulty">
             {{ '★'.repeat(currentQuestion.difficulty || 3) }}{{ '☆'.repeat(5 - (currentQuestion.difficulty || 3)) }}
           </span>

@@ -3,7 +3,7 @@
     <div class="nav-container">
       <div class="brand">
         <span class="logo-dot"></span>
-        <span class="logo-text">GK</span>
+        <span class="logo-text">国考</span>
       </div>
 
       <nav class="nav-links">
@@ -26,7 +26,7 @@
       </nav>
 
       <div class="nav-actions">
-        <div class="avatar" title="ZHAO Wenyang">Z</div>
+        <div class="avatar" title="赵文阳">赵</div>
       </div>
     </div>
   </header>

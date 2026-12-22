@@ -99,6 +99,6 @@ public class WrongQuestionController {
         // 3. 记录分析日志至 task_log 表
         // taskLogMapper.insertLog("DIAGNOSE", questionId, response.getTraceId());
         
-        return ResponseEntity.ok("Agent diagnostic workflow initiated. Pending API integration.");
+        return ResponseEntity.ok("错题诊断流程已启动，接口仍在接入中。");
     }
 }

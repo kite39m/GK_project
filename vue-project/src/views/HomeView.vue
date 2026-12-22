@@ -77,7 +77,7 @@
         <div class="input-inner">
           <ChatInputBox
             placeholder="输入你的备考问题..."
-            model="Pro"
+            model="专业版"
             :disabled="isChatLoading"
             @submit="handleChatSend"
           />
